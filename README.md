@@ -1,8 +1,16 @@
 # GenAI para Otimização de Campanhas de Performance
 
+## Sobre o projeto
+
+Projeto desenvolvido como parte de um bootcamp de GenAI e Dados, com foco na aplicação prática da inteligência artificial em marketing de performance.
+
+---
+
 ## Contexto e Objetivo
 
-A IA generativa está mudando a forma como campanhas de marketing são criadas e otimizadas. Este projeto explora, na prática, como usar essas ferramentas para ganhar escala, melhorar decisões e aumentar a eficiência em campanhas de performance.
+A IA generativa está mudando a forma como campanhas de marketing são criadas e otimizadas. Hoje, é possível ganhar escala, testar mais rápido e tomar decisões com mais base em dados.
+
+Este projeto tem como objetivo explorar, na prática, como a GenAI pode ser aplicada na otimização de campanhas de performance, com foco em:
 
 * Criação de anúncios em escala
 * Análise de dados e geração de insights
@@ -76,6 +84,32 @@ Crie 5 variações de anúncios para um SaaS de gestão empresarial, focando em 
 * Contexto e objetivo bem definidos fazem diferença
 * Ajustar e testar variações é parte do processo
 * Sem direcionamento, as respostas tendem a ser genéricas
+
+---
+
+## Exemplo prático de aplicação
+
+Para simular um cenário real, foi utilizado um prompt voltado para criação de anúncios de um produto SaaS.
+
+**Contexto:**
+Produto: SaaS de gestão empresarial
+Público: Pequenos empresários com dificuldade em organizar processos
+
+**Prompt utilizado:**
+Crie 5 variações de anúncios para um SaaS de gestão empresarial, focando em empresários que perdem tempo com processos manuais. Utilize gatilhos de urgência e prova social e limite os títulos a 30 caracteres.
+
+**Resultado observado:**
+
+* Geração rápida de múltiplas variações de anúncios
+* Uso de linguagem persuasiva
+* Diferentes abordagens de comunicação (dor, benefício, urgência)
+
+**Exemplo de variação gerada:**
+Título: Pare de perder tempo
+Descrição: Automatize sua gestão e ganhe produtividade hoje
+
+**Insight:**
+A IA permite aumentar significativamente a velocidade de criação de anúncios, facilitando testes A/B e ampliando as chances de identificar variações com melhor performance.
 
 ---
 
@@ -158,9 +192,9 @@ Sugira uma estratégia de mídia paga com foco em redução de CAC e aumento de 
 
 ## Conclusão
 
-A IA não substitui o profissional de marketing, mas amplia sua capacidade de execução e análise. O ganho está na combinação entre tecnologia e pensamento estratégico.
+O uso de IA em marketing não elimina a necessidade de estratégia. Pelo contrário, quanto mais automatizada a execução, maior a importância de saber fazer as perguntas certas e interpretar os dados com contexto de negócio.
 
-Saber estruturar boas perguntas e interpretar respostas passa a ser uma habilidade importante para quem trabalha com performance.
+A IA amplia a capacidade de execução, mas o diferencial continua sendo humano: pensamento crítico, direcionamento e tomada de decisão.
 
 ---
 
