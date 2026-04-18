@@ -19,6 +19,8 @@ Este projeto tem como objetivo explorar, na prática, como a GenAI pode ser apli
 
 A proposta foi utilizar o NotebookLM como apoio no processo de aprendizado, organizando fontes, testando diferentes abordagens de perguntas e consolidando os principais aprendizados em um material prático.
 
+Link da pesquisa: https://notebooklm.google.com/notebook/39e78eb0-1f52-4ed8-b465-6dd15600432a
+
 ---
 
 ## Curadoria de Fontes
