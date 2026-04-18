@@ -2,9 +2,7 @@
 
 ## Contexto e Objetivo
 
-A evolução da Inteligência Artificial Generativa vem mudando a forma como campanhas de marketing são planejadas, executadas e otimizadas. Hoje, é possível ganhar escala, testar mais rápido e tomar decisões com mais base em dados.
-
-Este projeto tem como objetivo entender, na prática, como a GenAI pode ser aplicada na otimização de campanhas de performance, com foco em:
+A IA generativa está mudando a forma como campanhas de marketing são criadas e otimizadas. Este projeto explora, na prática, como usar essas ferramentas para ganhar escala, melhorar decisões e aumentar a eficiência em campanhas de performance.
 
 * Criação de anúncios em escala
 * Análise de dados e geração de insights
